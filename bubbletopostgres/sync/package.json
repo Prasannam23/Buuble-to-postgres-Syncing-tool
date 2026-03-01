@@ -1,0 +1,11 @@
+{
+  "name": "bookleaf-sync-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "test": "node --test test/"
+  },
+  "dependencies": { "pg": "^8.12.0" }
+}

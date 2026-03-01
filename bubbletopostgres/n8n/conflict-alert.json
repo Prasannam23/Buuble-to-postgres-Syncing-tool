@@ -1,0 +1,31 @@
+{
+  "name": "BookLeaf sync conflict alert",
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "sync-conflict", "responseMode": "onReceived", "options": {} },
+      "id": "a1", "name": "Webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2,
+      "position": [0, 0], "webhookId": "sync-conflict"
+    },
+    {
+      "parameters": {
+        "jsCode": "const b=$input.first().json.body;const list=b.conflicts.map(c=>'• '+c.order_id+'.'+c.field+': Postgres='+JSON.stringify(c.pg_value)+' vs Bubble='+JSON.stringify(c.bubble_value)).join('\\n');return [{json:{text:'⚠️ '+b.conflicts.length+' sync conflict(s) need review\\n'+list+'\\n'+b.review_url}}];"
+      },
+      "id": "a2", "name": "Build message", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/REPLACE/ME/PLEASE",
+        "sendBody": true, "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.text }) }}",
+        "options": {}
+      },
+      "id": "a3", "name": "Notify Slack", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [480, 0]
+    }
+  ],
+  "connections": {
+    "Webhook": { "main": [[{ "node": "Build message", "type": "main", "index": 0 }]] },
+    "Build message": { "main": [[{ "node": "Notify Slack", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

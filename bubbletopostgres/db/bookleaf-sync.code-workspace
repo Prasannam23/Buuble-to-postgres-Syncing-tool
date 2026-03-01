@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "bookleaf-sync",
+			"path": ".."
+		},
+		{
+			"name": "mock-bubble",
+			"path": "../../../mock-bubble"
+		}
+	],
+	"settings": {}
+}

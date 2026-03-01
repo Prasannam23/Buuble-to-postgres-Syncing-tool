@@ -1,0 +1,201 @@
+order_code,customer_email,item,quantity,amount,status,order_date
+ORD-1001,karan.singh34@example.com,Paneer Thali,2,240,Placed,2026-11-30
+ORD-1002,aman.patel4@example.com,Dal Rice Combo,1,90,Cancelled,2026-10-14
+ORD-1003,sahil.singh9@example.com,Rajma Chawal,4,400,Delivered,2026-10-17
+ORD-1004,aarav.joshi30@example.com,Dal Rice Combo,3,270,Placed,2026-10-08
+ORD-1005,meera.patel29@example.com,Aloo Paratha (2),4,240,Delivered,2026-10-31
+ORD-1006,sahil.singh9@example.com,Dal Rice Combo,1,90,Placed,2026-11-17
+ORD-1007,aarav.joshi30@example.com,Dal Rice Combo,3,270,Cancelled,2026-11-14
+ORD-1008,rahul.yadav13@example.com,Veg Biryani,1,150,Delivered,2026-10-24
+ORD-1009,rahul.joshi48@example.com,Veg Biryani,1,150,Delivered,2026-10-20
+ORD-1010,riya.joshi44@example.com,Masala Dosa,1,70,Cancelled,2026-10-17
+ORD-1011,vivek.khan10@example.com,Rajma Chawal,3,300,Out for delivery,2026-11-19
+ORD-1012,priya.mishra40@example.com,Veg Biryani,3,450,Preparing,2026-11-09
+ORD-1013,rahul.joshi15@example.com,Aloo Paratha (2),2,120,Cancelled,2026-10-26
+ORD-1014,priya.verma12@example.com,Masala Dosa,2,140,Delivered,2026-11-01
+ORD-1015,riya.verma1@example.com,Dal Rice Combo,1,90,Cancelled,2026-10-18
+ORD-1016,priya.verma12@example.com,Chole Bhature,3,240,Delivered,2026-11-08
+ORD-1017,neha.verma46@example.com,Dal Rice Combo,4,360,Out for delivery,2026-10-24
+ORD-1018,tanvi.verma6@example.com,Paneer Thali,2,240,Preparing,2026-10-31
+ORD-1019,rahul.yadav13@example.com,Veg Biryani,3,450,Delivered,2026-11-09
+ORD-1020,aarav.joshi30@example.com,Rajma Chawal,1,100,Delivered,2026-10-23
+ORD-1021,yash.rao42@example.com,Aloo Paratha (2),1,60,Placed,2026-11-28
+ORD-1022,aarav.joshi30@example.com,Chole Bhature,2,160,Preparing,2026-10-28
+ORD-1023,karan.khan5@example.com,Aloo Paratha (2),3,180,Cancelled,2026-11-30
+ORD-1024,meera.patel29@example.com,Masala Dosa,4,280,Delivered,2026-11-17
+ORD-1025,vivek.khan10@example.com,Paneer Thali,2,240,Preparing,2026-10-02
+ORD-1026,vivek.patel41@example.com,Veg Biryani,4,600,Preparing,2026-11-09
+ORD-1027,yash.rao42@example.com,Aloo Paratha (2),4,240,Out for delivery,2026-10-10
+ORD-1028,riya.verma1@example.com,Rajma Chawal,2,200,Placed,2026-11-21
+ORD-1029,ananya.patel33@example.com,Masala Dosa,1,70,Delivered,2026-11-29
+ORD-1030,priya.verma12@example.com,Veg Biryani,4,600,Cancelled,2026-11-25
+ORD-1031,aman.yadav16@example.com,Veg Biryani,1,150,Preparing,2026-10-19
+ORD-1032,rahul.joshi48@example.com,Rajma Chawal,2,200,Delivered,2026-10-21
+ORD-1033,neha.sharma8@example.com,Dal Rice Combo,4,360,Placed,2026-11-28
+ORD-1034,meera.patel29@example.com,Masala Dosa,3,210,Delivered,2026-11-07
+ORD-1035,rahul.mishra32@example.com,Aloo Paratha (2),4,240,Preparing,2026-11-04
+ORD-1036,meera.rao28@example.com,Veg Biryani,1,150,Cancelled,2026-10-12
+ORD-1037,rohan.rao49@example.com,Rajma Chawal,1,100,Cancelled,2026-10-10
+ORD-1038,aarav.joshi30@example.com,Veg Biryani,2,300,Delivered,2026-11-16
+ORD-1039,pooja.mishra20@example.com,Paneer Thali,1,120,Delivered,2026-11-03
+ORD-1040,rohan.rao49@example.com,Rajma Chawal,4,400,Placed,2026-11-26
+ORD-1041,rahul.joshi15@example.com,Rajma Chawal,1,100,Preparing,2026-10-18
+ORD-1042,rahul.mishra32@example.com,Paneer Thali,1,120,Delivered,2026-11-05
+ORD-1043,meera.rao28@example.com,Paneer Thali,1,120,Out for delivery,2026-11-09
+ORD-1044,riya.joshi44@example.com,Rajma Chawal,2,200,Out for delivery,2026-10-29
+ORD-1045,rahul.mishra32@example.com,Rajma Chawal,4,400,Preparing,2026-11-14
+ORD-1046,sahil.mishra35@example.com,Rajma Chawal,3,300,Preparing,2026-11-23
+ORD-1047,pooja.verma26@example.com,Chole Bhature,2,160,Placed,2026-10-26
+ORD-1048,aman.patel4@example.com,Chole Bhature,3,240,Delivered,2026-10-16
+ORD-1049,rahul.yadav13@example.com,Chole Bhature,1,80,Delivered,2026-10-20
+ORD-1050,rohan.rao49@example.com,Aloo Paratha (2),1,60,Preparing,2026-11-30
+ORD-1051,sahil.singh9@example.com,Masala Dosa,3,210,Out for delivery,2026-11-26
+ORD-1052,karan.rao14@example.com,Veg Biryani,4,600,Delivered,2026-11-30
+ORD-1053,yash.verma31@example.com,Paneer Thali,4,480,Preparing,2026-11-12
+ORD-1054,vivek.khan10@example.com,Aloo Paratha (2),2,120,Delivered,2026-10-28
+ORD-1055,sneha.khan21@example.com,Rajma Chawal,4,400,Delivered,2026-10-13
+ORD-1056,karan.khan5@example.com,Dal Rice Combo,3,270,Delivered,2026-10-24
+ORD-1057,sahil.mishra35@example.com,Paneer Thali,3,360,Delivered,2026-10-29
+ORD-1058,tanvi.yadav24@example.com,Masala Dosa,1,70,Out for delivery,2026-11-03
+ORD-1059,rahul.mishra32@example.com,Rajma Chawal,3,300,Placed,2026-10-08
+ORD-1060,tanvi.verma6@example.com,Aloo Paratha (2),2,120,Placed,2026-10-17
+ORD-1061,rohan.rao49@example.com,Dal Rice Combo,1,90,Preparing,2026-10-18
+ORD-1062,dev.verma27@example.com,Aloo Paratha (2),2,120,Cancelled,2026-11-28
+ORD-1063,isha.rao25@example.com,Masala Dosa,3,210,Preparing,2026-11-04
+ORD-1064,riya.joshi44@example.com,Rajma Chawal,4,400,Out for delivery,2026-10-06
+ORD-1065,riya.joshi44@example.com,Dal Rice Combo,1,90,Preparing,2026-10-28
+ORD-1066,riya.verma1@example.com,Paneer Thali,3,360,Delivered,2026-10-06
+ORD-1067,karan.khan5@example.com,Aloo Paratha (2),3,180,Delivered,2026-11-24
+ORD-1068,aman.yadav16@example.com,Veg Biryani,1,150,Cancelled,2026-10-08
+ORD-1069,sneha.khan21@example.com,Chole Bhature,1,80,Delivered,2026-10-27
+ORD-1070,sneha.yadav2@example.com,Dal Rice Combo,2,180,Delivered,2026-11-15
+ORD-1071,vivek.khan10@example.com,Veg Biryani,1,150,Out for delivery,2026-10-04
+ORD-1072,meera.khan19@example.com,Veg Biryani,2,300,Delivered,2026-10-20
+ORD-1073,priya.gupta18@example.com,Rajma Chawal,2,200,Delivered,2026-11-02
+ORD-1074,pooja.yadav17@example.com,Masala Dosa,2,140,Out for delivery,2026-11-21
+ORD-1075,sneha.yadav2@example.com,Paneer Thali,3,360,Placed,2026-10-02
+ORD-1076,rahul.mishra32@example.com,Masala Dosa,2,140,Delivered,2026-10-16
+ORD-1077,yash.rao42@example.com,Chole Bhature,1,80,Cancelled,2026-11-11
+ORD-1078,karan.singh34@example.com,Chole Bhature,4,320,Cancelled,2026-11-26
+ORD-1079,riya.joshi44@example.com,Chole Bhature,3,240,Preparing,2026-10-15
+ORD-1080,sahil.patel45@example.com,Dal Rice Combo,2,180,Delivered,2026-11-10
+ORD-1081,rohan.singh22@example.com,Veg Biryani,4,600,Placed,2026-11-23
+ORD-1082,aman.patel4@example.com,Veg Biryani,1,150,Delivered,2026-11-17
+ORD-1083,vivek.khan10@example.com,Dal Rice Combo,4,360,Placed,2026-10-06
+ORD-1084,rahul.mishra32@example.com,Masala Dosa,4,280,Delivered,2026-10-19
+ORD-1085,riya.joshi44@example.com,Rajma Chawal,2,200,Out for delivery,2026-10-03
+ORD-1086,vivek.khan10@example.com,Chole Bhature,2,160,Out for delivery,2026-10-29
+ORD-1087,riya.verma23@example.com,Paneer Thali,3,360,Out for delivery,2026-11-05
+ORD-1088,sneha.yadav2@example.com,Dal Rice Combo,2,180,Out for delivery,2026-10-14
+ORD-1089,rohan.singh0@example.com,Dal Rice Combo,2,180,Out for delivery,2026-10-25
+ORD-1090,pooja.yadav17@example.com,Paneer Thali,4,480,Delivered,2026-11-11
+ORD-1091,rahul.mishra32@example.com,Veg Biryani,2,300,Cancelled,2026-10-01
+ORD-1092,karan.khan5@example.com,Paneer Thali,3,360,Preparing,2026-10-26
+ORD-1093,isha.rao25@example.com,Rajma Chawal,1,100,Placed,2026-10-20
+ORD-1094,karan.khan5@example.com,Dal Rice Combo,2,180,Delivered,2026-11-03
+ORD-1095,yash.rao42@example.com,Aloo Paratha (2),2,120,Delivered,2026-11-20
+ORD-1096,rahul.joshi48@example.com,Rajma Chawal,4,400,Out for delivery,2026-11-16
+ORD-1097,priya.gupta18@example.com,Chole Bhature,2,160,Delivered,2026-11-09
+ORD-1098,sneha.yadav2@example.com,Masala Dosa,2,140,Cancelled,2026-11-23
+ORD-1099,neha.verma46@example.com,Masala Dosa,4,280,Delivered,2026-11-21
+ORD-1100,ananya.patel33@example.com,Rajma Chawal,2,200,Cancelled,2026-11-02
+ORD-1101,kavya.rao43@example.com,Rajma Chawal,1,100,Delivered,2026-11-21
+ORD-1102,karan.khan5@example.com,Masala Dosa,2,140,Placed,2026-10-03
+ORD-1103,tanvi.verma6@example.com,Veg Biryani,3,450,Delivered,2026-11-23
+ORD-1104,priya.mishra40@example.com,Chole Bhature,1,80,Placed,2026-11-10
+ORD-1105,yash.verma31@example.com,Rajma Chawal,2,200,Out for delivery,2026-10-01
+ORD-1106,neha.sharma47@example.com,Chole Bhature,1,80,Delivered,2026-11-27
+ORD-1107,yash.rao42@example.com,Rajma Chawal,1,100,Delivered,2026-10-05
+ORD-1108,aman.yadav16@example.com,Masala Dosa,4,280,Cancelled,2026-10-05
+ORD-1109,rahul.joshi15@example.com,Aloo Paratha (2),3,180,Delivered,2026-11-18
+ORD-1110,neha.sharma47@example.com,Veg Biryani,2,300,Delivered,2026-10-30
+ORD-1111,aman.patel4@example.com,Chole Bhature,4,320,Delivered,2026-11-28
+ORD-1112,rohan.rao49@example.com,Masala Dosa,3,210,Placed,2026-11-09
+ORD-1113,aman.patel4@example.com,Masala Dosa,2,140,Delivered,2026-10-10
+ORD-1114,vivek.patel41@example.com,Dal Rice Combo,3,270,Delivered,2026-11-14
+ORD-1115,rohan.singh0@example.com,Dal Rice Combo,2,180,Delivered,2026-10-04
+ORD-1116,kavya.rao43@example.com,Chole Bhature,3,240,Placed,2026-11-14
+ORD-1117,priya.gupta18@example.com,Veg Biryani,4,600,Delivered,2026-11-03
+ORD-1118,meera.patel29@example.com,Dal Rice Combo,4,360,Delivered,2026-11-19
+ORD-1119,meera.khan19@example.com,Paneer Thali,2,240,Placed,2026-11-29
+ORD-1120,priya.gupta18@example.com,Chole Bhature,1,80,Delivered,2026-10-05
+ORD-1121,pooja.yadav17@example.com,Aloo Paratha (2),4,240,Delivered,2026-10-14
+ORD-1122,isha.patel37@example.com,Veg Biryani,1,150,Placed,2026-10-10
+ORD-1123,riya.verma23@example.com,Masala Dosa,3,210,Preparing,2026-11-08
+ORD-1124,tanvi.sharma7@example.com,Aloo Paratha (2),3,180,Delivered,2026-10-24
+ORD-1125,yash.verma31@example.com,Veg Biryani,4,600,Delivered,2026-10-02
+ORD-1126,yash.verma31@example.com,Veg Biryani,1,150,Delivered,2026-10-29
+ORD-1127,neha.verma46@example.com,Chole Bhature,3,240,Preparing,2026-10-27
+ORD-1128,pooja.mishra20@example.com,Dal Rice Combo,4,360,Placed,2026-11-23
+ORD-1129,pooja.mishra20@example.com,Dal Rice Combo,1,90,Cancelled,2026-10-22
+ORD-1130,tanvi.sharma7@example.com,Aloo Paratha (2),4,240,Preparing,2026-11-15
+ORD-1131,aman.yadav16@example.com,Paneer Thali,3,360,Out for delivery,2026-10-05
+ORD-1132,isha.patel37@example.com,Chole Bhature,4,320,Placed,2026-10-24
+ORD-1133,kavya.gupta3@example.com,Chole Bhature,3,240,Out for delivery,2026-10-07
+ORD-1134,priya.mishra40@example.com,Paneer Thali,3,360,Preparing,2026-10-16
+ORD-1135,rahul.mishra32@example.com,Dal Rice Combo,4,360,Out for delivery,2026-10-13
+ORD-1136,dev.verma27@example.com,Aloo Paratha (2),3,180,Placed,2026-11-21
+ORD-1137,sahil.mishra35@example.com,Aloo Paratha (2),4,240,Delivered,2026-10-14
+ORD-1138,kavya.gupta3@example.com,Masala Dosa,1,70,Delivered,2026-10-27
+ORD-1139,vivek.patel41@example.com,Chole Bhature,2,160,Cancelled,2026-10-19
+ORD-1140,sahil.mishra35@example.com,Chole Bhature,1,80,Preparing,2026-10-11
+ORD-1141,sneha.khan21@example.com,Chole Bhature,4,320,Out for delivery,2026-10-20
+ORD-1142,isha.rao25@example.com,Dal Rice Combo,3,270,Delivered,2026-10-16
+ORD-1143,sahil.mishra35@example.com,Dal Rice Combo,4,360,Delivered,2026-10-26
+ORD-1144,vivek.patel41@example.com,Paneer Thali,2,240,Preparing,2026-10-05
+ORD-1145,sahil.mishra35@example.com,Veg Biryani,4,600,Preparing,2026-10-29
+ORD-1146,dev.verma27@example.com,Dal Rice Combo,4,360,Preparing,2026-11-05
+ORD-1147,karan.khan5@example.com,Veg Biryani,2,300,Preparing,2026-10-22
+ORD-1148,pooja.mishra20@example.com,Rajma Chawal,1,100,Preparing,2026-10-24
+ORD-1149,riya.verma1@example.com,Dal Rice Combo,2,180,Delivered,2026-11-25
+ORD-1150,pooja.verma26@example.com,Chole Bhature,4,320,Delivered,2026-11-03
+ORD-1151,pooja.yadav17@example.com,Veg Biryani,4,600,Out for delivery,2026-11-18
+ORD-1152,pooja.yadav17@example.com,Paneer Thali,4,480,Delivered,2026-10-24
+ORD-1153,karan.khan5@example.com,Veg Biryani,2,300,Out for delivery,2026-11-27
+ORD-1154,isha.rao25@example.com,Veg Biryani,4,600,Delivered,2026-10-29
+ORD-1155,riya.verma1@example.com,Chole Bhature,3,240,Preparing,2026-10-03
+ORD-1156,isha.patel37@example.com,Chole Bhature,4,320,Delivered,2026-10-01
+ORD-1157,ananya.patel33@example.com,Paneer Thali,4,480,Cancelled,2026-10-30
+ORD-1158,tanvi.verma6@example.com,Chole Bhature,2,160,Preparing,2026-10-10
+ORD-1159,neha.verma46@example.com,Veg Biryani,1,150,Delivered,2026-11-11
+ORD-1160,karan.khan5@example.com,Aloo Paratha (2),4,240,Delivered,2026-11-19
+ORD-1161,neha.sharma8@example.com,Paneer Thali,1,120,Preparing,2026-11-06
+ORD-1162,neha.sharma8@example.com,Paneer Thali,3,360,Delivered,2026-10-17
+ORD-1163,riya.joshi44@example.com,Rajma Chawal,4,400,Cancelled,2026-10-08
+ORD-1164,meera.khan19@example.com,Paneer Thali,1,120,Delivered,2026-11-30
+ORD-1165,tanvi.yadav24@example.com,Rajma Chawal,2,200,Out for delivery,2026-10-15
+ORD-1166,rohan.singh0@example.com,Aloo Paratha (2),1,60,Delivered,2026-10-20
+ORD-1167,pooja.mishra20@example.com,Chole Bhature,3,240,Delivered,2026-11-23
+ORD-1168,ananya.patel33@example.com,Veg Biryani,4,600,Preparing,2026-11-05
+ORD-1169,pooja.verma26@example.com,Veg Biryani,1,150,Delivered,2026-11-11
+ORD-1170,riya.verma1@example.com,Dal Rice Combo,1,90,Preparing,2026-11-01
+ORD-1171,karan.khan5@example.com,Masala Dosa,4,280,Out for delivery,2026-10-15
+ORD-1172,riya.verma23@example.com,Masala Dosa,4,280,Preparing,2026-11-01
+ORD-1173,sahil.patel45@example.com,Paneer Thali,3,360,Delivered,2026-10-24
+ORD-1174,priya.verma12@example.com,Masala Dosa,4,280,Placed,2026-11-21
+ORD-1175,rahul.yadav13@example.com,Dal Rice Combo,1,90,Delivered,2026-10-13
+ORD-1176,karan.rao14@example.com,Dal Rice Combo,2,180,Delivered,2026-10-15
+ORD-1177,tanvi.verma6@example.com,Dal Rice Combo,3,270,Delivered,2026-11-01
+ORD-1178,karan.rao14@example.com,Rajma Chawal,2,200,Delivered,2026-10-27
+ORD-1179,karan.singh38@example.com,Masala Dosa,1,70,Preparing,2026-11-29
+ORD-1180,rahul.yadav13@example.com,Chole Bhature,1,80,Placed,2026-11-08
+ORD-1181,kavya.gupta3@example.com,Veg Biryani,4,600,Delivered,2026-10-04
+ORD-1182,meera.rao28@example.com,Veg Biryani,4,600,Delivered,2026-11-26
+ORD-1183,karan.khan5@example.com,Dal Rice Combo,1,90,Preparing,2026-10-22
+ORD-1184,vivek.patel41@example.com,Veg Biryani,2,300,Delivered,2026-11-17
+ORD-1185,meera.khan19@example.com,Chole Bhature,1,80,Delivered,2026-11-16
+ORD-1186,sneha.khan21@example.com,Chole Bhature,3,240,Delivered,2026-10-11
+ORD-1187,karan.khan5@example.com,Paneer Thali,1,120,Out for delivery,2026-10-06
+ORD-1188,tanvi.sharma7@example.com,Dal Rice Combo,4,360,Delivered,2026-11-18
+ORD-1189,rohan.singh22@example.com,Veg Biryani,4,600,Cancelled,2026-11-22
+ORD-1190,karan.khan5@example.com,Dal Rice Combo,4,360,Placed,2026-11-15
+ORD-1191,riya.verma23@example.com,Chole Bhature,2,160,Delivered,2026-11-28
+ORD-1192,pooja.mishra20@example.com,Chole Bhature,2,160,Out for delivery,2026-11-17
+ORD-1193,priya.mishra40@example.com,Chole Bhature,1,80,Delivered,2026-10-16
+ORD-1194,sneha.yadav2@example.com,Aloo Paratha (2),4,240,Delivered,2026-10-03
+ORD-1195,kavya.gupta3@example.com,Chole Bhature,1,80,Out for delivery,2026-10-13
+ORD-1196,karan.singh38@example.com,Masala Dosa,1,70,Out for delivery,2026-10-24
+ORD-1197,ananya.sharma39@example.com,Dal Rice Combo,3,270,Placed,2026-10-17
+ORD-1198,pooja.yadav17@example.com,Masala Dosa,3,210,Out for delivery,2026-10-01
+ORD-1199,riya.verma1@example.com,Masala Dosa,1,70,Cancelled,2026-10-15
+ORD-1200,sahil.patel45@example.com,Paneer Thali,4,480,Delivered,2026-11-19
